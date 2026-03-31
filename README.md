@@ -108,13 +108,13 @@ Nama database: `portofolio_db`
 
 1. **Clone repositori ini**
    ```bash
-   git clone https://github.com/username/MinPro1PBW.git
+   git clone https://github.com/username/Minpro2PBW.git
    ```
 
 2. **Pindahkan folder ke direktori server lokal**
    ```
-   htdocs/MinPro1PBW/   ← untuk XAMPP
-   www/MinPro1PBW/      ← untuk WAMP/Laragon
+   htdocs/Minpro2PBW/   ← untuk XAMPP
+   www/Minpro2PBW/      ← untuk WAMP/Laragon
    ```
 
 3. **Buat database MySQL**
@@ -129,7 +129,7 @@ Nama database: `portofolio_db`
 
 5. **Jalankan di browser**
    ```
-   http://localhost/MinPro1PBW/
+   http://localhost/Minpro2PBW/
    ```
 
 ---
