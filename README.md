@@ -160,7 +160,3 @@ Mengatur tampilan custom di luar Bootstrap, termasuk:
 
 **Marza Hanaya Melodya Goga**  
 Mahasiswi Sistem Informasi — Universitas Mulawarman
-
----
-
-> *Website ini dibuat sebagai Mini Project mata kuliah Pemrograman Berbasis Web (PBW)*
